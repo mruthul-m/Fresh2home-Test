@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-14T18:57:17 IST" name="Default suite" finished-at="2026-02-14T18:57:22 IST" duration-ms="5260">
+    <groups>
+    </groups>
+    <test started-at="2026-02-14T18:57:17 IST" name="Default test" finished-at="2026-02-14T18:57:22 IST" duration-ms="5260">
+      <class name="com.freshtohome.test.HomePage">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:com.freshtohome.test.HomePage@233795b6]" started-at="2026-02-14T18:57:17 IST" name="beforeClass" finished-at="2026-02-14T18:57:22 IST" duration-ms="4974" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method signature="testHome()[pri:0, instance:com.freshtohome.test.HomePage@233795b6]" started-at="2026-02-14T18:57:22 IST" name="testHome" finished-at="2026-02-14T18:57:22 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testHome -->
+        <test-method is-config="true" signature="quitDriver()[pri:0, instance:com.freshtohome.test.HomePage@233795b6]" started-at="2026-02-14T18:57:22 IST" name="quitDriver" finished-at="2026-02-14T18:57:22 IST" duration-ms="241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+      </class> <!-- com.freshtohome.test.HomePage -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
